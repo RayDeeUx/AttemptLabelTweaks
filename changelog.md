@@ -1,4 +1,6 @@
 # AttemptLabelTweaks Changelog
+## v1.0.4
+- Port to Geode v5.9.0 to use  `geode::Label`  .
 ## v1.0.3
 - Port to GD 2.2081.
 ## v1.0.2
