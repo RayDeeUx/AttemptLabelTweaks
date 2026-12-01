@@ -1,4 +1,6 @@
 # AttemptLabelTweaks Changelog
+## v1.0.5
+- 2.2091 as a game update was a net negative.
 ## v1.0.4
 - Port to Geode v5.9.0 to use  `geode::Label`  .
 ## v1.0.3
